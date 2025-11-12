@@ -1,0 +1,418 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		5F5FDAF82EC4DD49003B29BD /* BitSet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F5FDAF32EC4DD49003B29BD /* BitSet.swift */; };
+		5F5FDAF92EC4DD49003B29BD /* CountConformingBitmasks.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F5FDAF42EC4DD49003B29BD /* CountConformingBitmasks.swift */; };
+		5F5FDAFA2EC4DD49003B29BD /* main.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F5FDAF52EC4DD49003B29BD /* main.swift */; };
+		5F5FDAFB2EC4DD49003B29BD /* UnionFind.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F5FDAF62EC4DD49003B29BD /* UnionFind.swift */; };
+		5F5FDAFD2EC4DE06003B29BD /* MonotonicStack.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F5FDAFC2EC4DE06003B29BD /* MonotonicStack.swift */; };
+		5F5FDAFF2EC4DE11003B29BD /* Counters.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F5FDAFE2EC4DE11003B29BD /* Counters.swift */; };
+		5F5FDB042EC51ADB003B29BD /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = 5F5FDB022EC51ADB003B29BD /* main.m */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		5F5FDAD72EC4C11C003B29BD /* CopyFiles */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = /usr/share/man/man1/;
+			dstSubfolderSpec = 0;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 1;
+		};
+		5F5FDAE22EC4C127003B29BD /* CopyFiles */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = /usr/share/man/man1/;
+			dstSubfolderSpec = 0;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 1;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		5F5FDAD92EC4C11C003B29BD /* LeetC */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; includeInIndex = 0; path = LeetC; sourceTree = BUILT_PRODUCTS_DIR; };
+		5F5FDAE42EC4C127003B29BD /* LeetSwift */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; includeInIndex = 0; path = LeetSwift; sourceTree = BUILT_PRODUCTS_DIR; };
+		5F5FDAF32EC4DD49003B29BD /* BitSet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BitSet.swift; sourceTree = "<group>"; };
+		5F5FDAF42EC4DD49003B29BD /* CountConformingBitmasks.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CountConformingBitmasks.swift; sourceTree = "<group>"; };
+		5F5FDAF52EC4DD49003B29BD /* main.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = main.swift; sourceTree = "<group>"; };
+		5F5FDAF62EC4DD49003B29BD /* UnionFind.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UnionFind.swift; sourceTree = "<group>"; };
+		5F5FDAFC2EC4DE06003B29BD /* MonotonicStack.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MonotonicStack.swift; sourceTree = "<group>"; };
+		5F5FDAFE2EC4DE11003B29BD /* Counters.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Counters.swift; sourceTree = "<group>"; };
+		5F5FDB022EC51ADB003B29BD /* main.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = main.m; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		5F5FDAD62EC4C11C003B29BD /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5F5FDAE12EC4C127003B29BD /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		5F5FDAC02EC4C0BC003B29BD = {
+			isa = PBXGroup;
+			children = (
+				5F5FDB032EC51ADB003B29BD /* LeetC */,
+				5F5FDAF72EC4DD49003B29BD /* LeetSwift */,
+				5F5FDACA2EC4C0BC003B29BD /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		5F5FDACA2EC4C0BC003B29BD /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				5F5FDAD92EC4C11C003B29BD /* LeetC */,
+				5F5FDAE42EC4C127003B29BD /* LeetSwift */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		5F5FDAF72EC4DD49003B29BD /* LeetSwift */ = {
+			isa = PBXGroup;
+			children = (
+				5F5FDB052EC51AF4003B29BD /* Data */,
+				5F5FDB062EC51B01003B29BD /* Problems */,
+				5F5FDAF52EC4DD49003B29BD /* main.swift */,
+			);
+			path = LeetSwift;
+			sourceTree = "<group>";
+		};
+		5F5FDB032EC51ADB003B29BD /* LeetC */ = {
+			isa = PBXGroup;
+			children = (
+				5F5FDB022EC51ADB003B29BD /* main.m */,
+			);
+			path = LeetC;
+			sourceTree = "<group>";
+		};
+		5F5FDB052EC51AF4003B29BD /* Data */ = {
+			isa = PBXGroup;
+			children = (
+				5F5FDAF32EC4DD49003B29BD /* BitSet.swift */,
+				5F5FDAFE2EC4DE11003B29BD /* Counters.swift */,
+				5F5FDAFC2EC4DE06003B29BD /* MonotonicStack.swift */,
+				5F5FDAF62EC4DD49003B29BD /* UnionFind.swift */,
+			);
+			path = Data;
+			sourceTree = "<group>";
+		};
+		5F5FDB062EC51B01003B29BD /* Problems */ = {
+			isa = PBXGroup;
+			children = (
+				5F5FDAF42EC4DD49003B29BD /* CountConformingBitmasks.swift */,
+			);
+			path = Problems;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		5F5FDAD82EC4C11C003B29BD /* LeetC */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 5F5FDADF2EC4C11C003B29BD /* Build configuration list for PBXNativeTarget "LeetC" */;
+			buildPhases = (
+				5F5FDAD52EC4C11C003B29BD /* Sources */,
+				5F5FDAD62EC4C11C003B29BD /* Frameworks */,
+				5F5FDAD72EC4C11C003B29BD /* CopyFiles */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = LeetC;
+			packageProductDependencies = (
+			);
+			productName = LeetC;
+			productReference = 5F5FDAD92EC4C11C003B29BD /* LeetC */;
+			productType = "com.apple.product-type.tool";
+		};
+		5F5FDAE32EC4C127003B29BD /* LeetSwift */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 5F5FDAE82EC4C127003B29BD /* Build configuration list for PBXNativeTarget "LeetSwift" */;
+			buildPhases = (
+				5F5FDAE02EC4C127003B29BD /* Sources */,
+				5F5FDAE12EC4C127003B29BD /* Frameworks */,
+				5F5FDAE22EC4C127003B29BD /* CopyFiles */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = LeetSwift;
+			packageProductDependencies = (
+			);
+			productName = LeetSwift;
+			productReference = 5F5FDAE42EC4C127003B29BD /* LeetSwift */;
+			productType = "com.apple.product-type.tool";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		5F5FDAC12EC4C0BC003B29BD /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2600;
+				LastUpgradeCheck = 2600;
+				TargetAttributes = {
+					5F5FDAD82EC4C11C003B29BD = {
+						CreatedOnToolsVersion = 26.0.1;
+					};
+					5F5FDAE32EC4C127003B29BD = {
+						CreatedOnToolsVersion = 26.0.1;
+					};
+				};
+			};
+			buildConfigurationList = 5F5FDAC42EC4C0BC003B29BD /* Build configuration list for PBXProject "LeetTools" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 5F5FDAC02EC4C0BC003B29BD;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 5F5FDACA2EC4C0BC003B29BD /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				5F5FDAD82EC4C11C003B29BD /* LeetC */,
+				5F5FDAE32EC4C127003B29BD /* LeetSwift */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		5F5FDAD52EC4C11C003B29BD /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5F5FDB042EC51ADB003B29BD /* main.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5F5FDAE02EC4C127003B29BD /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5F5FDAF82EC4DD49003B29BD /* BitSet.swift in Sources */,
+				5F5FDAFD2EC4DE06003B29BD /* MonotonicStack.swift in Sources */,
+				5F5FDAF92EC4DD49003B29BD /* CountConformingBitmasks.swift in Sources */,
+				5F5FDAFA2EC4DD49003B29BD /* main.swift in Sources */,
+				5F5FDAFF2EC4DE11003B29BD /* Counters.swift in Sources */,
+				5F5FDAFB2EC4DD49003B29BD /* UnionFind.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		5F5FDACE2EC4C0BC003B29BD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		5F5FDACF2EC4C0BC003B29BD /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		5F5FDADD2EC4C11C003B29BD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Debug;
+		};
+		5F5FDADE2EC4C11C003B29BD /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Release;
+		};
+		5F5FDAE92EC4C127003B29BD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		5F5FDAEA2EC4C127003B29BD /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		5F5FDAC42EC4C0BC003B29BD /* Build configuration list for PBXProject "LeetTools" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5F5FDACE2EC4C0BC003B29BD /* Debug */,
+				5F5FDACF2EC4C0BC003B29BD /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		5F5FDADF2EC4C11C003B29BD /* Build configuration list for PBXNativeTarget "LeetC" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5F5FDADD2EC4C11C003B29BD /* Debug */,
+				5F5FDADE2EC4C11C003B29BD /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		5F5FDAE82EC4C127003B29BD /* Build configuration list for PBXNativeTarget "LeetSwift" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5F5FDAE92EC4C127003B29BD /* Debug */,
+				5F5FDAEA2EC4C127003B29BD /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 5F5FDAC12EC4C0BC003B29BD /* Project object */;
+}
